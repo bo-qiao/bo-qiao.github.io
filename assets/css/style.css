@@ -269,3 +269,25 @@ code, pre { font-family: "SF Mono", "Consolas", "Menlo", monospace; }
   font-size: 0.85rem;
   color: var(--text-muted);
 }
+
+/* Light theme: only background and text colors change */
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --surface: #f6f8fa;
+  --border: #d0d7de;
+  --text: #1f2328;
+  --text-muted: #59636e;
+  --code-bg: #f6f8fa;
+  --footer-bg: #f6f8fa;
+}
+.theme-toggle {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.95rem;
+  line-height: 1;
+  padding: 6px 10px;
+}
+.theme-toggle:hover { color: var(--accent); border-color: var(--accent); }

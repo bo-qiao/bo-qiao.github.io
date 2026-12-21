@@ -47,9 +47,18 @@ layout: default
         load().forEach(function (c, i) {
           var li = document.createElement('li');
           li.className = 'comment';
-          li.innerHTML = '<strong class="comment-name"></strong><p class="comment-text"></p>';
+          li.innerHTML = '<strong class="comment-name"></strong> <time class="comment-date"></time><p class="comment-text"></p>';
           li.querySelector('.comment-name').textContent = c.name;
           li.querySelector('.comment-text').textContent = c.text;
+          if (c.date) {
+            var when = new Date(c.date);
+            var timeEl = li.querySelector('.comment-date');
+            timeEl.setAttribute('datetime', c.date);
+            timeEl.textContent = when.toLocaleString(undefined, {
+              year: 'numeric', month: 'short', day: 'numeric',
+              hour: 'numeric', minute: '2-digit'
+            });
+          }
 
           var actions = document.createElement('div');
           actions.className = 'comment-actions';

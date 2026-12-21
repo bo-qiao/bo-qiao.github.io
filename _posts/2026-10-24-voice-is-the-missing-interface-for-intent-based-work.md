@@ -114,3 +114,17 @@ And there is a privacy question nobody has fully answered: how should raw audio,
 The next step in AI interaction is not replacing the keyboard with a microphone. It is allowing users to think aloud and collaborate with agents in natural language, while the agents retain context, understand intent, and perform useful work.
 
 Voice is not a convenience feature, not another input method to bolt onto a chat box. For intent-based work, it is the interface. The agent that understands what I mean — not just what I said — will be the one that can hear me.
+
+---
+
+## Addendum, December 21, 2026: Voice, Two Months Later
+
+Two months ago I wrote that true full-duplex conversation existed in research systems but not in the smartest models. That sentence is now wrong.
+
+On December 11, OpenAI retired its older voice modes and made GPT-Live — a single full-duplex model that listens while it speaks — the default for every ChatGPT voice conversation. Five days later, Google shipped Gemini Live Duplex 1, its first model that can see, listen, and talk at the same time, backchannels and interruptions included. Full duplex went from research demo to default setting in one week.
+
+So Level 2, native audio understanding, has arrived. What has not arrived is Level 3: a voice agent that holds task state, uses tools, and knows the difference between thinking aloud and giving an instruction. The models can now share the floor. They still cannot be trusted with the work.
+
+And dictation? It did not die. Wispr Flow raised $280M at a $2B valuation in August, selling exactly the thing I argued against: speech turned into clean text in whatever app you are already in. That is not a refutation. It is a clue about destinations. When the destination is a text box — an email, a Slack message, a prompt — dictation is the right tool, because text is what that box wants. When the destination is an agent, dictation is a bottleneck, because the agent never hears you.
+
+The split is not voice versus text. It is talking *into software* versus talking *to an agent*. The first got better and richer. The second just became possible. The interesting work is still the second one.

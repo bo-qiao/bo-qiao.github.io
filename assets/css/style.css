@@ -7,7 +7,6 @@
   --accent: #4cc9f0;
   --accent-hover: #6cbbff;
   --code-bg: #101317;
-  --footer-bg: #080a0b;
   --wrapper-w: 760px;
 }
 
@@ -44,7 +43,6 @@ code, pre { font-family: "SF Mono", "Consolas", "Menlo", monospace; }
   position: sticky;
   top: 0;
   background: var(--bg);
-  border-bottom: 1px solid var(--border);
   z-index: 10;
 }
 .site-header-inner {
@@ -200,8 +198,6 @@ code, pre { font-family: "SF Mono", "Consolas", "Menlo", monospace; }
 
 /* Footer */
 .site-footer {
-  border-top: 1px solid var(--border);
-  background: var(--footer-bg);
   padding: 20px 0 24px;
   flex-shrink: 0;
 }
@@ -278,7 +274,6 @@ code, pre { font-family: "SF Mono", "Consolas", "Menlo", monospace; }
   --text: #1f2328;
   --text-muted: #59636e;
   --code-bg: #f6f8fa;
-  --footer-bg: #f6f8fa;
 }
 .theme-toggle {
   background: none;

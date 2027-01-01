@@ -207,12 +207,22 @@ code, pre { font-family: "SF Mono", "Consolas", "Menlo", monospace; }
   justify-content: center;
 }
 .site-footer .copyright {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   text-align: center;
   font-size: 0.8rem;
   letter-spacing: 0.04em;
   color: var(--text-muted);
   margin: 0;
   opacity: 0.85;
+}
+.site-footer .copyright-logo {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+  flex-shrink: 0;
 }
 
 /* Page layout: single column under the header */
